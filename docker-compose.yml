@@ -1,0 +1,13 @@
+services:
+  memory-os:
+    build: .
+    container_name: agentic-episodic-memory-os
+    ports:
+      - "8000:8000"
+    environment:
+      - MEMORY_OS_DB_PATH=/data/memory_os.db
+    volumes:
+      - memory_data:/data
+
+volumes:
+  memory_data:
